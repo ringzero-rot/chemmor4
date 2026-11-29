@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T18:43:54Z",
+ "updatedAt": "2026-11-29T05:29:48Z",
  "generatedBy": "scraper.py",
  "count": 23,
  "items": [
@@ -388,7 +388,7 @@
    "sourceUrl": "https://www.facebook.com/jitarsarama/",
    "sourceName": "เพจ จิตอาสารามาธิบดี",
    "note": "รอบสมัครเต็มเร็วมาก (ประมาณ 1–4 นาที) ควรเข้าระบบก่อนเวลาเปิดรับ",
-   "linkStatus": "unknown"
+   "linkStatus": "empty"
   },
   {
    "id": "rajavithi-timebank",

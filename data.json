@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T03:54:33Z",
+ "updatedAt": "2026-12-18T16:40:24Z",
  "generatedBy": "scraper.py",
  "count": 49,
  "items": [
@@ -388,7 +388,7 @@
    "sourceUrl": "https://www.facebook.com/jitarsarama/",
    "sourceName": "เพจ จิตอาสารามาธิบดี",
    "note": "รอบสมัครเต็มเร็วมาก (ประมาณ 1–4 นาที) ควรเข้าระบบก่อนเวลาเปิดรับ",
-   "linkStatus": "empty"
+   "linkStatus": "unknown"
   },
   {
    "id": "rajavithi-timebank",
@@ -1220,7 +1220,7 @@
    "sourceUrl": "https://dekport.com/volunteer/%E0%B8%AB%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88-%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%A2-%E0%B8%A1%E0%B8%B0%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%87%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A1",
    "sourceName": "DekPort (แหล่งรวมข่าว)",
    "note": "⚠️ ดึงอัตโนมัติจากแหล่งรวมข่าว ยังไม่ผ่านการตรวจด้วยมือ — โปรดยืนยันกับต้นทางก่อนสมัคร",
-   "linkStatus": "unknown"
+   "linkStatus": "open"
   },
   {
    "id": "auto-DekPort-8",
@@ -1580,7 +1580,7 @@
    "sourceUrl": "https://dekport.com/volunteer/%E0%B9%80%E0%B8%A2%E0%B9%87%E0%B8%9A-%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A1%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1-%E0%B8%AA%E0%B9%88%E0%B8%87-%E0%B8%81%E0%B8%B3%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%83%E0%B8%88-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%A2-%E0%B8%A1%E0%B8%B0%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%87",
    "sourceName": "DekPort (แหล่งรวมข่าว)",
    "note": "⚠️ ดึงอัตโนมัติจากแหล่งรวมข่าว ยังไม่ผ่านการตรวจด้วยมือ — โปรดยืนยันกับต้นทางก่อนสมัคร",
-   "linkStatus": "unknown"
+   "linkStatus": "open"
   },
   {
    "id": "auto-DekPort-18",
@@ -1616,7 +1616,7 @@
    "sourceUrl": "https://dekport.com/volunteer/%E0%B8%AD%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B9%81%E0%B8%A2%E0%B8%81%E0%B8%A2%E0%B8%B2-%E0%B8%AB%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%AB%E0%B8%99%E0%B8%B8%E0%B8%99-%E0%B9%82%E0%B8%AD%E0%B9%88%E0%B8%87%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7-%E0%B8%9B%E0%B8%A5%E0%B8%B2%E0%B9%83%E0%B8%88%E0%B8%94%E0%B8%B5",
    "sourceName": "DekPort (แหล่งรวมข่าว)",
    "note": "⚠️ ดึงอัตโนมัติจากแหล่งรวมข่าว ยังไม่ผ่านการตรวจด้วยมือ — โปรดยืนยันกับต้นทางก่อนสมัคร",
-   "linkStatus": "unknown"
+   "linkStatus": "open"
   },
   {
    "id": "auto-DekPort-19",
@@ -1652,7 +1652,7 @@
    "sourceUrl": "https://dekport.com/volunteer/%E0%B8%AD%E0%B8%B2%E0%B8%AA%E0%B8%B2-%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9A%E0%B8%B5%E0%B8%9A%E0%B8%A1%E0%B8%B7%E0%B8%AD",
    "sourceName": "DekPort (แหล่งรวมข่าว)",
    "note": "⚠️ ดึงอัตโนมัติจากแหล่งรวมข่าว ยังไม่ผ่านการตรวจด้วยมือ — โปรดยืนยันกับต้นทางก่อนสมัคร",
-   "linkStatus": "unknown"
+   "linkStatus": "open"
   },
   {
    "id": "auto-DekPort-20",
@@ -1806,7 +1806,7 @@
    "org": "พบผ่าน DekPort",
    "area": "—",
    "icon": "🔎",
-   "title": "ค่ายรามาปณิธาน ครั้งที่ 30 เหลือ 20 ชม. 9 นาที",
+   "title": "ค่ายรามาปณิธาน ครั้งที่ 30 เหลือ 7 ชม. 21 นาที",
    "scopeShort": "รายการนี้ดึงอัตโนมัติจากเว็บรวมข่าว — โปรดกดลิงก์เพื่อตรวจรายละเอียดและวันสมัครก่อนสมัครทุกครั้ง",
    "scope": [
     "รายละเอียดอยู่ที่หน้าต้นทาง (กดปุ่มแหล่งข้อมูล/สมัคร)"

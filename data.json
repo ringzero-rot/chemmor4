@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T16:00:51Z",
+ "updatedAt": "2026-12-21T03:53:34Z",
  "generatedBy": "scraper.py",
  "count": 49,
  "items": [
@@ -678,7 +678,7 @@
    "sourceUrl": "https://redcross.or.th/",
    "sourceName": "สภากาชาดไทย · ยุวกาชาด",
    "note": "เป็นโครงการรายปี รอบตัวอย่างคือปี 2568 (ปิดแล้ว) · ติดตามรอบใหม่ทางสำนักงานยุวกาชาด เหมาะกับน้องสายผู้นำ/มีพอร์ตจิตอาสาอยู่แล้ว",
-   "linkStatus": "open"
+   "linkStatus": "unknown"
   },
   {
    "id": "rtaf-tasamin",
@@ -885,7 +885,7 @@
    "sourceUrl": "https://www.rama.mahidol.ac.th/",
    "sourceName": "คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี",
    "note": "เป็นงานรายปี · วันที่ยังเป็นประมาณการ โปรดยืนยันกำหนดการล่าสุดที่เพจ/เว็บคณะฯ",
-   "linkStatus": "open"
+   "linkStatus": "unknown"
   },
   {
    "id": "vajira-student",

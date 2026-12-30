@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-30T04:51:37Z",
+ "updatedAt": "2026-12-30T18:20:27Z",
  "generatedBy": "scraper.py",
- "count": 50,
+ "count": 49,
  "items": [
   {
    "id": "siriraj-blood",
@@ -978,42 +978,6 @@
    "org": "พบผ่าน DekPort",
    "area": "—",
    "icon": "🔎",
-   "title": "ตรวจสถานะที่ระบบจิตอาสาของศูนย์การแพทย์",
-   "scopeShort": "รายการนี้ดึงอัตโนมัติจากเว็บรวมข่าว — โปรดกดลิงก์เพื่อตรวจรายละเอียดและวันสมัครก่อนสมัครทุกครั้ง",
-   "scope": [
-    "รายละเอียดอยู่ที่หน้าต้นทาง (กดปุ่มแหล่งข้อมูล/สมัคร)"
-   ],
-   "qual": [
-    "ตรวจคุณสมบัติที่หน้าต้นทาง"
-   ],
-   "quota": "ดูที่ต้นทาง",
-   "workDays": "ดูที่ต้นทาง",
-   "cost": "ดูที่ต้นทาง",
-   "cert": false,
-   "certNote": "ตรวจสอบเรื่องเกียรติบัตรที่หน้าต้นทาง",
-   "applyOpen": null,
-   "applyClose": null,
-   "keyDate": null,
-   "keyType": "close",
-   "dateConfirmed": false,
-   "status": "open",
-   "howTo": [
-    "กดปุ่มด้านล่างไปยังหน้าต้นทาง แล้วทำตามขั้นตอนที่ระบุ"
-   ],
-   "applyUrl": "https://www.gj.mahidol.ac.th/gjvolunteer/",
-   "sourceUrl": "https://www.gj.mahidol.ac.th/gjvolunteer/",
-   "sourceName": "DekPort (แหล่งรวมข่าว)",
-   "note": "⚠️ ดึงอัตโนมัติจากแหล่งรวมข่าว ยังไม่ผ่านการตรวจด้วยมือ — โปรดยืนยันกับต้นทางก่อนสมัคร",
-   "linkStatus": "empty"
-  },
-  {
-   "id": "auto-DekPort-2",
-   "cat": "volunteer",
-   "unverified": true,
-   "hospital": "โครงการจากแหล่งรวมข่าว",
-   "org": "พบผ่าน DekPort",
-   "area": "—",
-   "icon": "🔎",
    "title": "ดูวิธีลงทะเบียนอาสายุวกาชาด สภากาชาดไทย",
    "scopeShort": "รายการนี้ดึงอัตโนมัติจากเว็บรวมข่าว — โปรดกดลิงก์เพื่อตรวจรายละเอียดและวันสมัครก่อนสมัครทุกครั้ง",
    "scope": [
@@ -1043,7 +1007,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-3",
+   "id": "auto-DekPort-2",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1079,7 +1043,7 @@
    "linkStatus": "unknown"
   },
   {
-   "id": "auto-DekPort-4",
+   "id": "auto-DekPort-3",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1115,7 +1079,7 @@
    "linkStatus": "unknown"
   },
   {
-   "id": "auto-DekPort-5",
+   "id": "auto-DekPort-4",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1151,7 +1115,7 @@
    "linkStatus": "unknown"
   },
   {
-   "id": "auto-DekPort-6",
+   "id": "auto-DekPort-5",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1187,14 +1151,14 @@
    "linkStatus": "unknown"
   },
   {
-   "id": "auto-DekPort-7",
+   "id": "auto-DekPort-6",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
    "org": "พบผ่าน DekPort",
    "area": "—",
    "icon": "🔎",
-   "title": "ค่ายสัตวแพทย์ คอร์สออนไลน์ดูวิดีโอยาว 1 ปี เหลือ 22 ชม. 17 นาที",
+   "title": "ค่ายสัตวแพทย์ คอร์สออนไลน์ดูวิดีโอยาว 1 ปี เหลือ 5 ชม. 40 นาที",
    "scopeShort": "รายการนี้ดึงอัตโนมัติจากเว็บรวมข่าว — โปรดกดลิงก์เพื่อตรวจรายละเอียดและวันสมัครก่อนสมัครทุกครั้ง",
    "scope": [
     "รายละเอียดอยู่ที่หน้าต้นทาง (กดปุ่มแหล่งข้อมูล/สมัคร)"
@@ -1223,7 +1187,7 @@
    "linkStatus": "unknown"
   },
   {
-   "id": "auto-DekPort-8",
+   "id": "auto-DekPort-7",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1259,7 +1223,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-9",
+   "id": "auto-DekPort-8",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1295,7 +1259,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-10",
+   "id": "auto-DekPort-9",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1331,7 +1295,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-11",
+   "id": "auto-DekPort-10",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1367,7 +1331,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-12",
+   "id": "auto-DekPort-11",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1403,7 +1367,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-13",
+   "id": "auto-DekPort-12",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1439,7 +1403,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-14",
+   "id": "auto-DekPort-13",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1475,7 +1439,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-15",
+   "id": "auto-DekPort-14",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1511,7 +1475,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-16",
+   "id": "auto-DekPort-15",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1547,7 +1511,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-17",
+   "id": "auto-DekPort-16",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1583,7 +1547,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-18",
+   "id": "auto-DekPort-17",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1619,7 +1583,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-19",
+   "id": "auto-DekPort-18",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1655,7 +1619,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-20",
+   "id": "auto-DekPort-19",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1691,7 +1655,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-21",
+   "id": "auto-DekPort-20",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1727,7 +1691,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-22",
+   "id": "auto-DekPort-21",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1763,7 +1727,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-23",
+   "id": "auto-DekPort-22",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1799,7 +1763,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-24",
+   "id": "auto-DekPort-23",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",
@@ -1835,7 +1799,7 @@
    "linkStatus": "open"
   },
   {
-   "id": "auto-DekPort-25",
+   "id": "auto-DekPort-24",
    "cat": "volunteer",
    "unverified": true,
    "hospital": "โครงการจากแหล่งรวมข่าว",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:16:54Z",
+ "updatedAt": "2027-01-01T18:46:45Z",
  "generatedBy": "scraper.py",
  "count": 48,
  "items": [
@@ -885,7 +885,7 @@
    "sourceUrl": "https://www.rama.mahidol.ac.th/",
    "sourceName": "คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี",
    "note": "เป็นงานรายปี · วันที่ยังเป็นประมาณการ โปรดยืนยันกำหนดการล่าสุดที่เพจ/เว็บคณะฯ",
-   "linkStatus": "unknown"
+   "linkStatus": "open"
   },
   {
    "id": "vajira-student",
